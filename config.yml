@@ -1,0 +1,17 @@
+session:
+  update-interval: 30
+  query-server: false
+  session-info:
+    host-name: "sukasaba"
+    world-name: "すかさば！SKSB-SUKASABA-"
+    ip: "nethernet.ringonw.com"
+    port: 3273
+    players: 0
+    max-players: 20
+
+friend-sync:
+  update-interval: 20
+  auto-follow: true
+  auto-unfollow: true
+
+debug-log: false
